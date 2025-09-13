@@ -1,0 +1,14 @@
+# Игнорируем виртуальное окружение
+.venv/
+venv/
+
+# Игнорируем секреты
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Системные файлы
+.DS_Store
+Thumbs.db
